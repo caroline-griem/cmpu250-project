@@ -25,7 +25,7 @@ Cleaned/edited datasets are:
 | Percent self-employed, 2025 | Percentage of self-employed workers in 2025  |  | ai\_job\_exposure.csv ai\_jobs\_clean.csv joint\_data.csv |
 | Occupational openings, 2025-35, annual average | Projected number of job openings for workers entering the occupation per year, on average.  |  | ai\_job\_exposure.csv ai\_jobs\_clean.csv joint\_data.csv |
 | Median annual wage, dollars, 2025 | The median annual wage in 2025 for each occupation.  |  | ai\_job\_exposure.csv ai\_jobs\_clean.csv joint\_data.csv |
-| Typical education | Degree Type  | 1 \- Bachelor’s Degree  2 \- No formal educational credential 3 \- Master’s Degree  | ai\_job\_exposure.csv ai\_jobs\_clean.csv joint\_data.csv |
+| Typical education | Degree Type  | 1 \- Bachelor’s Degree  2 \- No formal educational credential 3 \- Master’s Degree  | ai\_job\_exposure.csv ai\_jobs\_clean.csv joint\_data.csv |
 | Related work experience | Work experience related to occupation type  | 1 \- 5 years or more  2 \- Less than 5 years  3 \- None  | ai\_job\_exposure.csv ai\_jobs\_clean.csv joint\_data.csv |
 | Typical on-the-job training | Degree of training per occupation type  | 1 \- Short-term on-the-job training  2 \- None | ai\_job\_exposure.csv ai\_jobs\_clean.csv joint\_data.csv |
 | Relative AI exposure | Relative AI exposure per occupation  | 1 \- Very High  2 \- High  3 \- Moderate  4 \- Low   | ai\_job\_exposure.csv ai\_jobs\_clean.csv joint\_data.csv |
